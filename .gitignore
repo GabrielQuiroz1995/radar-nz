@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.godot/
+__pycache__/
+*.uid
+.env*
